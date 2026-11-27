@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Montserrat", Arial, Helvetica, sans-serif;
+
+    --color-limpiox-magenta: #FF2776;
+    --color-limpiox-red: #E20019;
+    --color-limpiox-cyan: #32C3DC;
+    --color-limpiox-navy: #323D4A;
+    --color-limpiox-slate: #54595F;
+    --color-limpiox-muted: #7A7A7A;
+    --color-limpiox-surface: #F4F9FB;
+    --color-limpiox-border: #E2ECF1;
+
+    --color-background: #FFFFFF;
+    --color-foreground: #323D4A;
+    --color-card: #FFFFFF;
+    --color-card-foreground: #323D4A;
+    --color-popover: #FFFFFF;
+    --color-popover-foreground: #323D4A;
+    --color-primary: #FF2776;
+    --color-primary-foreground: #FFFFFF;
+    --color-secondary: #32C3DC;
+    --color-secondary-foreground: #FFFFFF;
+    --color-muted: #F4F9FB;
+    --color-muted-foreground: #54595F;
+    --color-accent: #E20019;
+    --color-accent-foreground: #FFFFFF;
+    --color-border: #E2ECF1;
+    --color-input: #D5E3EA;
+    --color-ring: #32C3DC;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+    }
+
+    body {
+        background-color: var(--color-background);
+        color: var(--color-foreground);
+        overflow-x: hidden;
+    }
+
+    button:not(:disabled),
+    [role="button"]:not([aria-disabled="true"]),
+    a[href] {
+        cursor: pointer;
+    }
+}
+
+.limpiox-hero-gradient {
+    background: linear-gradient(180deg, #FF2776 0%, #E20019 100%);
+}
+
+.limpiox-pill-gradient {
+    background: linear-gradient(90deg, #FF2776 0%, #E20019 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
